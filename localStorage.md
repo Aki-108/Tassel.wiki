@@ -13,3 +13,10 @@ Use the key "tasselSettings" for all settings of any extension. But do not use i
 This chapter describes what keys and objects are currently in use.
 
 ## General Settings
+Key: "tasselSettings"
+* advancedBlacklist: Settings for the extension "Advanced Blacklist".
+* hideZero: Hide notification counter in sidebar that are "0".
+* postSubscriber: Settings for the extension "Post Subscriber".
+* rebloggedToCommunity: Settings for the extension "Reblogged to Community".
+* shortenSidebar: Shorten the expanded sidebar.
+* tassel: Settings for Tassel.
