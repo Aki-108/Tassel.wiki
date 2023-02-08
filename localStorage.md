@@ -20,3 +20,25 @@ Key: "tasselSettings"
 * rebloggedToCommunity: Settings for the extension "Reblogged to Community".
 * shortenSidebar: Shorten the expanded sidebar.
 * tassel: Settings for Tassel.
+
+## Post Subscriber
+Post Subscriber stores its data in two different files: "tasselSettings" and "tasselPostSubscriber".
+tasselSettings has the settings that are set by the user:
+Key: "tasselSettings.postSubscriber"
+* color: Accent color for the "new" marking on new comments.
+* interval: Time between checking for updates in ms.
+* loadingIndicator: Set to TRUE to use the loading spinnder in the sidebar.
+
+Key: "tasselPostSubscriber"
+* lastCheck: Last time the subscriptions have been checked for updates.
+* subscriptions: Array of subscriptions.
+
+Key: "tasselPostSubscriber.subscriptions"
+* id: Post ID.
+* visited: Last time the post was viewed.
+* author: Name of the post author.
+* title: Post title.
+* timestamp: The time the post was created.
+* edited: The time the post was edited.
+* comments: Number of the total comments on the post.
+* commentsSeen: Number of the comments on the last visit.
