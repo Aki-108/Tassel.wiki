@@ -21,6 +21,11 @@ Key: "tasselSettings"
 * shortenSidebar: Shorten the expanded sidebar.
 * tassel: Settings for Tassel.
 
+## Blocklist Annotations
+Key: "tasselBlocklistAnnotations.annotations"
+* user: Name of the user the annotation is for.
+* note: Content of the annotation.
+
 ## Post Subscriber
 Post Subscriber stores its data in two different files: "tasselSettings" and "tasselPostSubscriber".
 tasselSettings has the settings that are set by the user:
