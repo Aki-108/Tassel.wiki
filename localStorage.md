@@ -21,6 +21,17 @@ Key: "tasselSettings"
 * shortenSidebar: Shorten the expanded sidebar.
 * tassel: Settings for Tassel.
 
+## Advanced Blacklist
+Key: "tasselAdvancedBlacklist.blacklist"
+* blacklist: Array of strings of blacklist words.
+* whitelist: Array of strings of whitelist words.
+* apply.tags: Boolean for checking words in the post tags.
+* apply.body: Boolean for checking words in the post body.
+* apply.id: Boolean for checking words in the post ID.
+* apply.username: Legacy boolean for checking words in the username.
+* hide: Boolean for hideing the post completly, instead of collapsing it.
+* source: String for which community the post came from or who posted it.
+
 ## Blocklist Annotations
 Key: "tasselBlocklistAnnotations.annotations"
 * user: Name of the user the annotation is for.
