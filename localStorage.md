@@ -40,6 +40,7 @@ Key: "tasselBlocklistAnnotations.annotations"
 ## Post Subscriber
 Post Subscriber stores its data in two different files: "tasselSettings" and "tasselPostSubscriber".
 tasselSettings has the settings that are set by the user:
+
 Key: "tasselSettings.postSubscriber"
 * color: Accent color for the "new" marking on new comments.
 * interval: Time between checking for updates in ms.
@@ -58,3 +59,13 @@ Key: "tasselPostSubscriber.subscriptions"
 * edited: The time the post was edited.
 * comments: Number of the total comments on the post.
 * commentsSeen: Number of the comments on the last visit.
+
+## Tagging Tools
+Tagging Tools has no settings, so no entry in "tasselSettings". All of its data is stored in its own storage item.
+
+Key: "tasselTaggingTools"
+* tags: Array of objects.
+
+Key: "tasselTaggingTools.tags"
+* tag: String of a tag.
+* count: Number of times the tag has been used.
