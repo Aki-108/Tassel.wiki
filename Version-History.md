@@ -1,3 +1,23 @@
+**V0.2 - 14 Jan 2023**
+* Created Tassel
+* Added Lightbox V1.4
+* Added Post Subscriber V1.6
+* Added Reblogged to Community V2.2
+* Added 'Thanks' toast
+
+**V0.3 - 15 Jan 2023**
+* Updated styling
+* Added support for additional URL parameter
+
+**V1.0 - 15 Jan 2023**
+* Published Tassel V1.0
+
+**V1.1 - 19 Jan 2023**
+* Updated styling
+
+**V1.2 - 25 Jan 2023**
+* Updated Post Subscriber to V1.7
+
 **V1.2.1 - 28 Jan 2023**
 * Added Advanced Blacklist V0.2
 
