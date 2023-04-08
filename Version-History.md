@@ -35,3 +35,17 @@
 
 **V1.3.2 - 10 Mar 2023**
 * Added Tagging Tools V1.0
+
+**V1.4.0 - 08 Apr 2023**
+* Added Sticky Icons to Tassel
+* Added Sticky Toolbar to Tassel
+* Added Sticky Comment Headers to Tassel
+* Added a selection and data-viewer to the localStorage reset
+* Updated appearance of the extension list
+* Updated Advanced Blacklist to V1.0
+  * Added a "new line below" button
+  * Changed position of header descriptions
+  * Fixed a bug with opening blocked posts with their perma-link
+* Updated Lightbox to V1.5
+  * Fixed a bug with images with links
+* Updated styling
