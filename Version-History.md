@@ -37,9 +37,9 @@
 * Added Tagging Tools V1.0
 
 **V1.4.0 - 08 Apr 2023**
-* Added Sticky Icons to Tassel
-* Added Sticky Toolbar to Tassel
-* Added Sticky Comment Headers to Tassel
+* Added "Sticky Icons" to Tassel
+* Added "Sticky Toolbar" to Tassel
+* Added "Sticky Comment Headers" to Tassel
 * Added a selection and data-viewer to the localStorage reset
 * Updated appearance of the extension list
 * Updated Advanced Blacklist to V1.0
@@ -49,3 +49,11 @@
 * Updated Lightbox to V1.5
   * Fixed a bug with images with links
 * Updated styling
+
+**V1.4.1 - 18 Apr 2023**
+* Added "Turn golden Icons blue" to Tassel
+* Updated Tagging Tools to V1.1
+  * Fixed a bug where the script tried to load even on pages that don't have any tag input
+* Updated Post Subscriber to V2.3
+  * Fixed a bug where the modal appeared behind the background after Pillowfort's Premium Update
+* Updated styling for the same reason as the line above but for the Tassel modal
