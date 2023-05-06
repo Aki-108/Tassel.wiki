@@ -1,8 +1,10 @@
 **V1.4.2 - XX May 2023**
 * Updated Reblogged To Community to V2.4
   * Added the option to show tags in the reblog-tab
-* Updated Tagging Tools to V1.1
+* Updated Tagging Tools to V1.2
   * Fixed a bug where the script tried to load even on pages that don't have any tag input
+  * Added the option for default tags
+  * Added the option to auto-copy tags when reblogging a post
 
 **V1.4.1 - 18 Apr 2023**
 * Added "Turn golden Icons blue" to Tassel
