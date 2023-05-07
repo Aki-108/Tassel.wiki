@@ -1,4 +1,4 @@
-**V1.4.2 - XX May 2023**
+**V1.4.2 - 07 May 2023**
 * Updated Reblogged To Community to V2.4
   * Added the option to show tags in the reblog-tab
 * Updated Tagging Tools to V1.2
