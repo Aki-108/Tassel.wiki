@@ -1,3 +1,11 @@
+**V1.4.3 - 03 June 2023**
+* Updated how Tassel loads styles
+* Updated the dark-theme
+* Added some accessibility support to Tassel
+* Updated Post Subscriber to V2.4
+  * Updated the Subscriptions-Modal to a whole new design
+  * Added some accessibility support
+
 **V1.4.2 - 07 May 2023**
 * Updated Reblogged To Community to V2.4
   * Added the option to show tags in the reblog-tab
