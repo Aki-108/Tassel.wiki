@@ -1,4 +1,9 @@
-**V1.4.3 - 03 June 2023**
+**V1.4.4 - 12 Jun 2023**
+* Updated Post Subscriber to V2.5
+  * Added support for older browsers
+  * Changed styling to not be affected by fort styles
+
+**V1.4.3 - 03 Jun 2023**
 * Updated how Tassel loads styles
 * Updated the dark-theme
 * Added some accessibility support to Tassel
