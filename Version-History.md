@@ -1,4 +1,4 @@
-**V.4.5 - 18 Jun 2023**
+**V1.4.5 - 18 Jun 2023**
 * Updated Post Subscriber to V2.6
   * Fixed a bug with the legacy modal that caused the modal to not close correctly, leaving the user unable to interact with the page.
 
