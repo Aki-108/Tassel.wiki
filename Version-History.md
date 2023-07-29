@@ -1,3 +1,16 @@
+**V1.4.6 - 29 Jul 2023**
+* Added "Blur NSFW Images" to Tassel
+* Added JSON Manager
+* Updated Reblogged To Community to V2.5
+  * Changed to use JSON Manager
+* Updated Post Subscriber to V2.7
+  * Changed to use JSON Manager
+* Updated Tagging Tools to V1.3
+  * Changed to use JSON Manager
+* Updated Advanced Blacklist to V1.1
+  * Changed to use JSON Manager
+* Fixed a Pillowfort Bug where the Sidebar Backdrop would block the page on small screen widths
+
 **V1.4.5 - 18 Jun 2023**
 * Updated Post Subscriber to V2.6
   * Fixed a bug with the legacy modal that caused the modal to not close correctly, leaving the user unable to interact with the page.
