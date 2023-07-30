@@ -1,3 +1,6 @@
+**V1.4.7 - 30 Jul 2023**
+* Added missing styles for NSFW Blur
+
 **V1.4.6 - 29 Jul 2023**
 * Added "Blur NSFW Images" to Tassel
 * Added JSON Manager
