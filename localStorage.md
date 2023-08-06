@@ -15,11 +15,21 @@ This chapter describes what keys and objects are currently in use.
 ## General Settings
 Key: "tasselSettings"
 * advancedBlacklist: Settings for the extension "Advanced Blacklist".
+* blurNSFW: Blur media elements in a post flagged as NSFW.
+* extensions: List of active extensions with a timestamp of activation.
+* goldToBlue: Changes golden icons to blue.
 * hideZero: Hide notification counter in sidebar that are "0".
+* highlightComments: Flash a permalinked comment on load.
+* noFrames: Hide avatar frames.
+* nofity: List of which type of Tassel-Notification to display.
 * postSubscriber: Settings for the extension "Post Subscriber".
 * rebloggedToCommunity: Settings for the extension "Reblogged to Community".
 * shortenSidebar: Shorten the expanded sidebar.
-* tassel: Settings for Tassel.
+* showWIP: Display extensions that are still in development.
+* stickyCommentHeader: Always keep the text-tools on screen.
+* stickyIcons: Keep icons next to their post while scrolling.
+* taggingTools: Settings for the extension "Tagging Tools".
+* toastRead: Timestamp of the last read toast.
 
 ## Advanced Blacklist
 Key: "tasselAdvancedBlacklist.blacklist"
