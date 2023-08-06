@@ -1,3 +1,11 @@
+**V1.4.8 - 06 Aug 2023**
+* Added "Hide Avatar Frames" to Tassel
+* Added "Add Permalink to Post-Footer" to Tassel
+* Added "Remember Privacy Settings" to Tassel
+* Fixed the Tassel sidebar icon color in forts
+* Updated Collapsible Threads to V1.4
+  * Fixed the icon color in forts and in dark-mode
+
 **V1.4.7 - 30 Jul 2023**
 * Added missing styles for NSFW Blur
 
