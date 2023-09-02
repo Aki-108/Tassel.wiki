@@ -1,3 +1,12 @@
+**V1.4.9 - 02 Sep 2023**
+* Added Image Censor V1.0
+* Added Post Charts V1.0
+* Updated JSON Manger to also load comments
+* Updated Advanced Blacklist to V1.2
+  * Added compatibility with Image Censor
+* Fixed styling in Post Subscriber where the subscribe button always appeared pink in Dark-Mode
+* Removed "Blur NSFW Images" from Tassel
+
 **V1.4.8 - 06 Aug 2023**
 * Added "Hide Avatar Frames" to Tassel
 * Added "Add Permalink to Post-Footer" to Tassel
