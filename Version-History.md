@@ -1,3 +1,9 @@
+**V1.4.10 - 09 Sep 2023**
+* Updated Image Censor to V1.1
+  * Added pauseable GIFs
+* Updated Post Charts to V1.1
+  * Fixed the script from trying to load on every site.
+
 **V1.4.9 - 02 Sep 2023**
 * Added Image Censor V1.0
 * Added Post Charts V1.0
