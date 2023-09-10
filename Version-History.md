@@ -1,3 +1,11 @@
+**V1.5.0 - 10 Sep 2023**
+* Added "third-party" label for extensions
+* Improved the Tassel modal layout for mobile
+* Updated Post Charts to V1.2
+  * Fixed x-axis formatting
+* Updated Post Subscriber to V2.8
+  * Improved the subscriptions modal layout for mobile
+
 **V1.4.10 - 09 Sep 2023**
 * Updated Image Censor to V1.1
   * Added pauseable GIFs
