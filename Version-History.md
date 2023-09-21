@@ -1,3 +1,10 @@
+**V1.5.2 - 21 Sep 2023**
+* Fixed an Image Censor bug that caused NSFW images in the text body to not be blurred
+
+**V1.5.1 - 20 Sep 2023**
+* Added Sidebar Counts V0.3 by optimists-inbound
+* Removed the Sidebar Backdrop Fix from V1.4.6 because it was causing more problems than solving them
+
 **V1.5.0 - 10 Sep 2023**
 * Added "third-party" label for extensions
 * Improved the Tassel modal layout for mobile
