@@ -1,5 +1,6 @@
 **V1.5.3 - 25 Sep 2023**
 * Updated Sidebar Counts to V0.4
+  * Fixed the stops-at-20 issue, where numbers would stop counting at some multiple of 20
 
 **V1.5.2 - 21 Sep 2023**
 * Fixed an Image Censor bug that caused NSFW images in the text body to not be blurred
