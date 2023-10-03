@@ -1,3 +1,8 @@
+**V1.5.4 - 03 Oct 2023**
+* Improved HTML structure
+* Added Read This V1.0
+* Added Fort Archive V0.1
+
 **V1.5.3 - 25 Sep 2023**
 * Updated Sidebar Counts to V0.4
   * Fixed the stops-at-20 issue, where numbers would stop counting at some multiple of 20
