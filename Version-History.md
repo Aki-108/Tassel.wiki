@@ -1,3 +1,7 @@
+**V1.5.5 - 30 Oct 2023**
+* Added bottom permalink to the post modal
+* Changed the way styles load (non-extension styles)
+
 **V1.5.4 - 03 Oct 2023**
 * Improved HTML structure
 * Added Read This V1.0
