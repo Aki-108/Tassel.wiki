@@ -1,3 +1,13 @@
+**V1.5.6 - 30 Oct 2023**
+* Updated Image Censor to V1.2
+  * Changed the Play-Icon
+* Updated Advanced Blacklist to V1.3
+  * Added ARIA-labels
+  * Added compatibility with Read This
+  * Changed the way HTML elements are handled to be more reliable
+* Updated Read This to V1.1
+  * Added compatibility with Advanced Blacklist
+
 **V1.5.5 - 30 Oct 2023**
 * Added bottom permalink to the post modal
 * Changed the way styles load (non-extension styles)
