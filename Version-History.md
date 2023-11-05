@@ -1,3 +1,12 @@
+**V1.5.7 - 05 Nov 2023**
+* Added Hide Numbers V1.0
+* Updated Post Subscriber to V2.9
+  * Added support for Hide Numbers
+* Updated Tagging Tools to V1.4
+  * Added support for drafts
+* Updated JSON Manager to support drafts
+* Removed the setting 'Hide 0 Notification Counter'
+
 **V1.5.6 - 30 Oct 2023**
 * Updated Image Censor to V1.2
   * Changed the Play-Icon
