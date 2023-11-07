@@ -1,3 +1,6 @@
+**V1.5.8 - 07 Nov 2023**
+* Updated Image Censor styling to not blur the play button
+
 **V1.5.7 - 05 Nov 2023**
 * Added Hide Numbers V1.0
 * Updated Post Subscriber to V2.9
