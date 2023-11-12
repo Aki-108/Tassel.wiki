@@ -1,3 +1,10 @@
+**V1.5.9 - 12 Nov 2023**
+* Updated Advanced Blacklist to V1.4
+  * Added "Remove untagged Posts" option
+* Updated Reblogged to Community to V2.6
+  * Made loading more reliable
+* Added Version History link to About Page
+
 **V1.5.8 - 07 Nov 2023**
 * Updated Image Censor styling to not blur the play button
 
