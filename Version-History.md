@@ -1,3 +1,11 @@
+**V1.5.10 - 27 Nov 2023**
+* Added a JSON editor to Tassel
+* Updated Advanced Blacklist to V1.5
+  * Updated the "Remove untagged Posts" option to distinguish between following and not following
+* Updated Sidebar Counts to V1.0
+  * Added filtering of deleted users
+* Updated JSON Manager to include lists for follower/following/mutual users
+
 **V1.5.9 - 12 Nov 2023**
 * Updated Advanced Blacklist to V1.4
   * Added "Remove untagged Posts" option
