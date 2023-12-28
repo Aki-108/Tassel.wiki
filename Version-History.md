@@ -1,3 +1,19 @@
+**V1.5.11 - 28 Dec 2023**
+* Added Keyboard Shortcuts V0.1
+* Added User Muting V1.0
+* Updated Fort Archive to V0.2
+  * Added support for tag search, original posts, reblog filtering
+  * Added chronological reverse
+  * Added loading on up scroll
+* Updated Read This to V1.2
+  * Fix undefined error
+* Updated Tagging Tools to V1.5
+  * Added original tags to suggestions
+  * Removed database update on draft save
+* Updated Advanced Blacklist to V1.6
+  * Added the option to hide the Blacklist Post button
+* Updated JSON Manager to work on /reblog/ pages
+
 **V1.5.10 - 27 Nov 2023**
 * Added a JSON editor to Tassel
 * Updated Advanced Blacklist to V1.5
