@@ -1,3 +1,7 @@
+**V1.5.12 - 29 Dec 2023**
+* Updated User Muting to V1.1
+  * Fixed a bug where the button to a new line of users would clear all entered data
+
 **V1.5.11 - 28 Dec 2023**
 * Added Keyboard Shortcuts V0.1
 * Added User Muting V1.0
