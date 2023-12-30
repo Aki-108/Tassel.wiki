@@ -1,3 +1,14 @@
+**V1.5.13 - 30 Dec 2023**
+* Updated Post Charts to V1.3
+  * Changed the charts to start at the publishing date, not the creation date
+* Updated Tagging Tools to V1.6
+  * Added automatic sorting of stored tags
+  * Added a "Manage" section in the settings to remove rarely used tags
+  * Changed the layout of the settings
+* Updated User Muting to V1.2
+  * Added a filter to not block any posts in communities moderated by oneself
+* Updated JSON Manager to load data of followed communities
+
 **V1.5.12 - 29 Dec 2023**
 * Updated User Muting to V1.1
   * Fixed a bug where the button to a new line of users would clear all entered data
