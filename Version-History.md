@@ -1,3 +1,6 @@
+**V1.5.14 - 02 Jan 2024**
+* Updated styling of the Tassel modal and Tagging Tools to not be affected by fort styles
+
 **V1.5.13 - 30 Dec 2023**
 * Updated Post Charts to V1.3
   * Changed the charts to start at the publishing date, not the creation date
