@@ -1,3 +1,9 @@
+**V1.5.15 - 03 Jan 2024**
+* Updated Fort Archive to V0.3
+  * Added a function to find the last non-empty page
+  * Updated the jump-to-function to find non-existing dates
+  * Fixed order of months
+
 **V1.5.14 - 02 Jan 2024**
 * Updated styling of the Tassel modal and Tagging Tools to not be affected by fort styles
 
