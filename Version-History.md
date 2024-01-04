@@ -1,3 +1,11 @@
+**V1.5.16 - 04 Jan 2024**
+* Updated Advanced Blacklist to V1.7
+  * Updated tag links: Original tags in a community now link to a tag search in that community, instead of a site wide search
+* Updated Reblogged to Community to V2.7
+  * Updated tag links: Tags of a reblog to a community now link to a tag search in that community, instead of a search in the rebloggers fort
+* Updated User Muting to V1.3
+  * Fixed a bug where an error was thrown when visiting a community you are not following
+
 **V1.5.15 - 03 Jan 2024**
 * Updated Fort Archive to V0.3
   * Added a function to find the last non-empty page
