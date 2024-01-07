@@ -1,3 +1,13 @@
+**V1.5.17 - 07 Jan 2024**
+* Added options to export and import Tassel settings
+* Updated how bottom permalinks are generated
+* Updated Fort Archive to V0.4
+  * Added progress bar for loading jump-to-navigation
+  * Reverted month order change from V0.3
+* Updated User Muting to V1.4
+  * Removed blocking of posts on the authors fort
+* Updated JSON Manager to consider progomaö/reblogs post filtering when fetching fort data
+
 **V1.5.16 - 04 Jan 2024**
 * Updated Advanced Blacklist to V1.7
   * Updated tag links: Original tags in a community now link to a tag search in that community, instead of a site wide search
