@@ -1,3 +1,7 @@
+**V1.5.18 - 28 Jan 2024**
+* Updated User Muting to V1.5
+  * Fixed a bug that caused no muting of original posts
+
 **V1.5.17 - 07 Jan 2024**
 * Added options to export and import Tassel settings
 * Updated how bottom permalinks are generated
