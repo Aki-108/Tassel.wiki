@@ -1,3 +1,10 @@
+**V1.5.19 - 10 Feb 2024**
+* Fixed Tassel button position in the expanded sidebar
+* Updated Hide Numbers to V1.1
+  * Added Hide Queue Count
+* Updated Post Subscriber to V2.10
+  * Fixed button position in the expanded sidebar
+
 **V1.5.18 - 28 Jan 2024**
 * Updated User Muting to V1.5
   * Fixed a bug that caused no muting of original posts
