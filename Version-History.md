@@ -1,3 +1,9 @@
+**V1.5.20 - 17 Feb 2024**
+* Added Time Format V1.0
+* Added Queue and Schedule support for JSON Manager
+* Added a cap to load tries for loading lists of users in JSON Manager
+* Updated Icon URLs for Tassel, Advanced Blacklist, Fort Archive, Lightbox
+
 **V1.5.19 - 10 Feb 2024**
 * Fixed Tassel button position in the expanded sidebar
 * Updated Hide Numbers to V1.1
