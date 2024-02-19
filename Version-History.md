@@ -1,3 +1,17 @@
+**V1.5.21 - 19 Feb 2024**
+* Added URL parameter to link to extension setting page
+* Updated Time Format to V1.1
+  * Added option to format post date tooltip
+  * Fixed unintentional formating of queue and schedule times
+  * Fixed unintentional formating of non-key characters in the format setting
+  * Fixed loading on permalink pages for reblogs
+* Updated Reblogged to Community to V2.8
+  * Fixed a bug that broke the loading of like sources
+* Updated Read This to V1.3
+  * Fixed a bug that boke the feature of shortening long posts
+* Updated Fort Archive to V0.6
+  * Added cache for loaded pages, to speed up loading times and time jumps
+
 **V1.5.20 - 17 Feb 2024**
 * Added Time Format V1.0
 * Added Queue and Schedule support for JSON Manager
