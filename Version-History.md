@@ -1,3 +1,7 @@
+**V1.5.22 - 25 Feb 2024**
+* Updated Time Format to V1.2
+  * Fixed a bug for converting numbers to strings
+
 **V1.5.21 - 19 Feb 2024**
 * Added URL parameter to link to extension setting page
 * Updated Fort Archive to V0.6
