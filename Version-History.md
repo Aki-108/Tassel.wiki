@@ -1,3 +1,14 @@
+**V1.5.23 - 02 Mar 2024**
+* Updated Reblogged to Community to V2.9
+  * Fixed formating of likes list
+* Updated Tagging Tools to V2.0
+  * Added sorting of communities of reblog-to list
+  * Added modal for community rules
+  * Fixed Copy-Tags icon
+  * Fixed styling issue in dark-theme
+* Updated Time Format
+  * Fixed default formating of like notes
+
 **V1.5.22 - 25 Feb 2024**
 * Updated Time Format to V1.2
   * Fixed a bug for converting numbers to strings
