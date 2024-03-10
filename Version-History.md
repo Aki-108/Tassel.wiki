@@ -1,3 +1,13 @@
+**V1.6.0 - 10 Mar 2024**
+* Added appearance options to remove individual parts of the sidebar
+* Updated Post Charts to V1.4
+  * Added the 'Likes by Source' chart
+* Updated Read This to V1.4
+  * Fixed a bug with the post-view-modal and reblog-modal
+* Updated Tagging Tools to V2.1
+  * Fixed a bug that caused the 'Rules' button to appear multiple times
+* Fixed a JSON Manager bug with the post-view-modal and reblog-modal
+
 **V1.5.23 - 02 Mar 2024**
 * Updated Reblogged to Community to V2.9
   * Fixed formating of likes list
