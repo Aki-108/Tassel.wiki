@@ -1,3 +1,7 @@
+**V1.6.1 - 11 Mar 2024**
+* Updated Time Format to V1.4
+  * Fixed the relative time for post older than two years
+
 **V1.6.0 - 10 Mar 2024**
 * Added appearance options to remove individual parts of the sidebar
 * Updated Post Charts to V1.4
