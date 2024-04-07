@@ -1,3 +1,11 @@
+**V1.6.2 - 07 Apr 2024**
+* Updated Collapsible Threads to V1.5
+  * Added widening of comments
+* Updated Time Format to V1.5
+  * Fixed formating on the drafts page
+  * Removed relative timestamps in the 'weeks' format
+* Updated JSON Manager to fix Tagging Tools on permalink pages
+
 **V1.6.1 - 11 Mar 2024**
 * Updated Time Format to V1.4
   * Fixed the relative time for post older than two years
