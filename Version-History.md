@@ -1,3 +1,12 @@
+**V1.6.3 - 21 Sep 2024**
+* Added Added Accessibility V0.1
+* Added a debug mode
+* Updated Time Format to V1.6
+  * Fixed a bug with the [year] unit
+* Updated JSON Manager to make loading of various feeds more reliable
+* Changed Tagging Tools
+  * Removed the ability to sort the community list when composing a post - This is now a native Pillowfort feature
+
 **V1.6.2 - 07 Apr 2024**
 * Updated Collapsible Threads to V1.5
   * Added widening of comments
