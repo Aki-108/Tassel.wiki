@@ -1,3 +1,7 @@
+**V1.6.4 - 21 Sep 2024**
+* Updated Added Accessibility to V0.2
+  * Fixed a bug that broke the photo post editor
+
 **V1.6.3 - 21 Sep 2024**
 * Added Added Accessibility V0.1
 * Added a debug mode
