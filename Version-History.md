@@ -1,3 +1,22 @@
+**V1.7.0 - 28 Sep 2024**
+* Added settings to change the order of the post footer items
+* Updated Added Accessiblity to V0.3
+  * Fixed a bug for editing empty posts
+* Updated Fort Archive to V1.0 (no changes)
+* Updated Post Subscriber to V3.0
+  * Added debug mode
+  * Updated how menus are loaded
+  * Fixed visiblity of the "new" marker for small screens
+  * Fixed wrong icon colors on forts
+  * Fixed bug of having negative unread comments
+* Updated Time Format to V1.7
+  * Added activity timestamp
+  * Added debug mode
+  * Updated how data is loaded
+* Updated User Muting to V1.6
+  * Added muting of only NSFW post
+  * Added debug mode
+
 **V1.6.4 - 21 Sep 2024**
 * Updated Added Accessibility to V0.2
   * Fixed a bug that broke the photo post editor
