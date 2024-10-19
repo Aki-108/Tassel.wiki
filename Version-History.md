@@ -1,3 +1,10 @@
+**V1.7.1 - 19 Oct 2024**
+* Updated Collapsible Threads to V1.6
+  * Added settings to remove Pillowforts native Buttons "Collapse all replies to this comment" and "Scroll to root comment"
+* Fixed sidebar alignment of the Post Subscriber item
+* Renamed Reblogged to Community to Note Details
+  * Removed the feature of showing where a post has been reblogged to as this is now native to Pillowfort
+
 **V1.7.0 - 28 Sep 2024**
 * Added settings to change the order of the post footer items
 * Updated Added Accessiblity to V0.3
