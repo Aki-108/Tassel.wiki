@@ -1,3 +1,11 @@
+**V1.7.2 - 08 Dec 2024**
+* Updated Post Subscriber to V3.1
+  * Added sorting to the subscription list
+* Updated Note Details to V2.11
+  * Added the option to highlight new notification
+* Updated Tagging Tools V2.2
+  * Fixed a bug where tags copied from the original post would be overwritten with suggested tags
+
 **V1.7.1 - 19 Oct 2024**
 * Updated Collapsible Threads to V1.6
   * Added settings to remove Pillowforts native Buttons "Collapse all replies to this comment" and "Scroll to root comment"
