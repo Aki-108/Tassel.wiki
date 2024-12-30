@@ -1,3 +1,15 @@
+**V1.7.3 - 30 Dec 2024**
+* Updated Tagging Tools to V2.3
+  * Added the option to replace the drop down of communities to reblog to with a search field
+  * Added the option to move the community selection in the post editor to the bottom
+  * Added the option to display a second row of tag suggestions
+  * Added "community tags" to the suggestions, which are the pinned tags of the community you're posting to
+  * Added "related tags" to the suggestion, which are tags that you previously used together with tags you've already entered
+  * Added "original tags" to the suggestion, which are the tags the post author used
+  * Added the debug-mode feature to show the ranking of a suggested tag
+  * Fixed a bug where reblogging ones own posts would automatically put a comma into the empty tags list
+  * Fixed a bug where opening and closing the community rules in the reblog modal would break scrolling
+
 **V1.7.2 - 08 Dec 2024**
 * Updated Post Subscriber to V3.1
   * Added sorting to the subscription list
