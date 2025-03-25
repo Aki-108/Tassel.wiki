@@ -1,3 +1,12 @@
+**V1.7.4 - 25 Mar 2025**
+* Added the appearance option to automatically expand grouped notifications
+* Updated Advanced Blacklist to V1.9
+  * Added blocking of multi-word-phrases in the post body
+* Updated Tagging Tools to V2.4
+  * Fixed a bug where broken data would permanently break the extension
+  * Fixed a bug where the icon of the "copy tags" button would not display properly on some devices
+* Fixed a bug of JSON Manager with loading posts of a search after the first page
+
 **V1.7.3 - 30 Dec 2024**
 * Updated Tagging Tools to V2.3
   * Added the option to replace the drop down of communities to reblog to with a search field
