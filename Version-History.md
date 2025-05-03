@@ -1,3 +1,8 @@
+**V1.7.5 - 03 May 2025**
+* Added Moderation Aid V0.1
+* Added support for file-selection when importing settings
+* Fixed a bug in JSON Manager for loading empty communities
+
 **V1.7.4 - 25 Mar 2025**
 * Added the appearance option to automatically expand grouped notifications
 * Updated Advanced Blacklist to V1.9
