@@ -1,3 +1,6 @@
+**V1.7.6 - 25 Oct 2025**
+* Fixed a bug where the backdrop of the hamburger-menu-sidebar would be on when it should be off
+
 **V1.7.5 - 03 May 2025**
 * Added Moderation Aid V0.1
 * Added support for file-selection when importing settings
