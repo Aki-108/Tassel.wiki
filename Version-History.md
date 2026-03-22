@@ -1,3 +1,11 @@
+**V1.7.7 - 22 Mar 2026**
+* Updated Sidebar Counts to V2.0
+  * Changed the code to use JSON Manager instead of pulling the data itself
+  * Removed the stand-alone local storage item
+* Updated Tagging Tools to V2.5
+  * Added an informational text for reblogging a post, telling you if the post has recently been reblogged to that community
+* Updated JSON Manager to load the first page of reblogs of a post when opening the reblog modal
+
 **V1.7.6 - 25 Oct 2025**
 * Fixed a bug where the backdrop of the hamburger-menu-sidebar would be on when it should be off
 
