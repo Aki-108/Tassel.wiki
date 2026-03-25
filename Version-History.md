@@ -1,3 +1,4 @@
+# 2026
 **V1.7.7 - 22 Mar 2026**
 * Updated Sidebar Counts to V2.0
   * Changed the code to use JSON Manager instead of pulling the data itself
@@ -6,6 +7,7 @@
   * Added an informational text for reblogging a post, telling you if the post has recently been reblogged to that community
 * Updated JSON Manager to load the first page of reblogs of a post when opening the reblog modal
 
+# 2025
 **V1.7.6 - 25 Oct 2025**
 * Fixed a bug where the backdrop of the hamburger-menu-sidebar would be on when it should be off
 
@@ -23,6 +25,7 @@
   * Fixed a bug where the icon of the "copy tags" button would not display properly on some devices
 * Fixed a bug of JSON Manager with loading posts of a search after the first page
 
+# 2024
 **V1.7.3 - 30 Dec 2024**
 * Updated Tagging Tools to V2.3
   * Added the option to replace the drop down of communities to reblog to with a search field
@@ -177,6 +180,7 @@
 **V1.5.14 - 02 Jan 2024**
 * Updated styling of the Tassel modal and Tagging Tools to not be affected by fort styles
 
+# 2023
 **V1.5.13 - 30 Dec 2023**
 * Updated Post Charts to V1.3
   * Changed the charts to start at the publishing date, not the creation date
