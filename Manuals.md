@@ -3,10 +3,15 @@ This manual will guide you through the installation of Tassel step by step with 
 The places you'll have to click will be marked in pink dashed rectangles.
 
 1. Open Greasy Fork: <https://greasyfork.org/en/scripts/458254-tassel>
-![screenshot Greasy Fork](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep1.jpg?raw=true)
-2. Click "Install this script".
-3. If you don't have a script manager installed, Greasy Fork will prompt you to install one, otherwise skip to step 14. Click on the "Tampermonkey" link. This will open the extension store.
-4. Click "Add to Chrome".
+2. Click "Install this script".  
+![screenshot of Greasy Fork](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep1.jpg?raw=true)
+
+3. If you don't have a script manager installed, Greasy Fork will prompt you to install one, otherwise skip to step 14. Click on the "Tampermonkey" link. This will open the extension store.  
+![screenshot of Greasy Fork](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep2.jpg?raw=true)
+
+4. Click "Add to Chrome" in the top right corner.  
+![screenshot of the Chrome web store](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep3.jpg?raw=true)
+
 5. A popup will open. Click "Add extension".
 6. An informational pafe from Tampermonkey will open. This can be closed.
 7. Open the extensions list in Chrome by clicking the puzzle piece in the top right corner.
