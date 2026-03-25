@@ -12,16 +12,31 @@ The places you'll have to click will be marked in pink dashed rectangles.
 4. Click "Add to Chrome" in the top right corner.  
 ![screenshot of the Chrome web store](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep3.jpg?raw=true)
 
-5. A popup will open. Click "Add extension".
-6. An informational pafe from Tampermonkey will open. This can be closed.
-7. Open the extensions list in Chrome by clicking the puzzle piece in the top right corner.
-8. Click "Manage extensions".
-9. Make sure "Developer mode" is activated.
-10. Click on "Details" in the Tampermonkey entry.
-11. Enable "Allow User Scripts".
+5. A popup will open. Click "Add extension".  
+![screenshot of the Chrome web store](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep4.jpg?raw=true)
+
+6. An informational page from Tampermonkey will open. This can be closed.
+7. Open the extensions list in Chrome by clicking the puzzle piece in the top right corner.  
+![screenshot of Chrome](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep5.jpg?raw=true)
+
+8. Click "Manage extensions".  
+![screenshot of Chrome](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep6.jpg?raw=true)
+
+9. Make sure "Developer mode" is activated.  
+![screenshot of the Chrome extensions site](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep7.png?raw=true)
+
+10. Click on "Details" in the Tampermonkey entry.  
+![screenshot of the Chrome extensions site](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep8.jpg?raw=true)
+
+11. Enable "Allow User Scripts" at the bottom of the page.  
+![screenshot of the Chrome extensions site](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep9.jpg?raw=true)
+
 12. Navigate back to the Greasy Fork tab and close the "How to install" popup.
-13. Click "Install this script".
-14. A new Tampermonkey tab will open with the Tassel source code. Click "Install". Now you're all set to go.
+13. Click "Install this script" again.  
+![screenshot of Greasy Fork](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep1.jpg?raw=true)
+
+14. A new Tampermonkey tab will open with the Tassel source code. Click "Install". Now you're all set to go.  
+![screenshot of Tampermonkey](https://github.com/Aki-108/Tassel/blob/User-Guide/documents/images/InstallationStep10.jpg?raw=true)
 
 # Tagging Tools
 This extension helps you keep your tags consistent. Whenever you post, edit or reblog a post the tags you used will be added to your local database. The next time you tag something, the same tags will show up as suggestions.
