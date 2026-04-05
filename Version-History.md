@@ -1,4 +1,7 @@
 # 2026
+**V1.8.1 - 05 Apr 2026**
+* Fixed a bug that caused the last extension updates not to go through
+
 **V1.8.0 - 05 Apr 2026**
 * Changed the way extensions load
 * Updated Added Accessibility to V1.0
