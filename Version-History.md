@@ -1,4 +1,16 @@
 # 2026
+**V1.8.0**
+* Changed the way extensions load
+* Updated Added Accessibility to V1.0
+  * Added the feature to remove a forts theme
+* Updated Collapsible Threads to V1.7
+  * Fixed a bug that caused the button not to show up
+* Updated Tagging Tools to V2.6
+  * Add the feature to suggest tags when editing a community posts tags
+* Updated Time Format to V1.8
+  * Fixed a bug with formatting comments
+* Updated JSON Manager to reload comments when clicking the "load more replies" button
+
 **V1.7.7 - 22 Mar 2026**
 * Updated Sidebar Counts to V2.0
   * Changed the code to use JSON Manager instead of pulling the data itself
