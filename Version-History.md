@@ -9,7 +9,7 @@
 * Updated Collapsible Threads to V1.7
   * Fixed a bug that caused the button not to show up
 * Updated Tagging Tools to V2.6
-  * Add the feature to suggest tags when editing a community posts tags
+  * Added the feature to suggest tags when editing a community posts tags
 * Updated Time Format to V1.8
   * Fixed a bug with formatting comments
 * Updated JSON Manager to reload comments when clicking the "load more replies" button
