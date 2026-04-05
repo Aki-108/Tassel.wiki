@@ -1,5 +1,5 @@
 # 2026
-**V1.8.0**
+**V1.8.0 - 05 Apr 2026**
 * Changed the way extensions load
 * Updated Added Accessibility to V1.0
   * Added the feature to remove a forts theme
