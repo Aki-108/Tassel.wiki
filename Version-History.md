@@ -1,6 +1,18 @@
 # 2026
+**V1.8.4 - 19 Apr 2026**
+* Updated Added Accessibility to V1.1
+  * Added support for dark-mode
+  * Added the option to disable alt-text changes
+* Updated Post Charts to V1.5
+  * Added a chart for the funding progress in the sidebar
+  * Added a chart for the funding progress on the donation page
+* Updated User Muting to V1.7
+  * Added the option to completely hide comments
+  * Fixed a bug that threw an error on the last comment of a post
+* Fixed a styling issue in Post Subscriber, where the button to close the modal wasn't visible on mobile
+
 **V1.8.3 - 19 Apr 2026**
-* Reverted most changes, that were planed for the last update, after bugs occurred
+* Reverted most changes, that were planed for the last update, after bugs occurred in Chromium
 
 **V1.8.2 - 19 Apr 2026**
 * Added the option to left-align the post text body
