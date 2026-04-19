@@ -1,4 +1,10 @@
 # 2026
+**V1.8.3 - 19 Apr 2026**
+* Reverted most changes, that were planed for the last update, after bugs occurred
+
+**V1.8.2 - 19 Apr 2026**
+* Added the option to left-align the post text body
+
 **V1.8.1 - 05 Apr 2026**
 * Fixed a bug that caused the last extension updates not to go through
 
