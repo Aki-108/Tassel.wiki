@@ -4,7 +4,7 @@
   * Added an alert for muting a user multiple times
 * Updated Tagging Tools to V2.7
   * Changed that tags now also get added to the database when editing an existing post
-  * Changed that related tags are not capped to 50
+  * Changed that related tags are now capped to 50
   * Fixed tag suggestions showing up twice
 * Updated Time Format to V1.9
   * Changed the tool-tip formatting
