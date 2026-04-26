@@ -1,4 +1,26 @@
 # 2026
+**V1.9.0 - 26 Apr 2026**
+* Updated User Muting to V1.8
+  * Added an alert for muting a user multiple times
+* Updated Tagging Tools to V2.7
+  * Changed that tags now also get added to the database when editing an existing post
+  * Changed that related tags are not capped to 50
+  * Fixed tag suggestions showing up twice
+* Updated Time Format to V1.9
+  * Changed the tool-tip formatting
+* Updated Advanced Blacklist to V1.10
+  * Minor optimizations
+* Updated Added Accessibility to V1.2
+  * Fixed a bug where the text body would disappear when editing a post
+  * Fixed a Pillowfort bug where the alt-text would clear when editing a post
+* Updated Post Subscriber to V3.2
+  * Fixed a bug with drafts
+* Updated Note Details to V2.12
+  * Fixed a bug with drafts
+  * Fixed highlighting of new notifications
+* Changed the navigation in the Tassel modal from a horizontal scroller to a drop-down on small screens
+* Fixed a bug that broke "Remember Privacy Settings"
+
 **V1.8.4 - 19 Apr 2026**
 * Updated Added Accessibility to V1.1
   * Added support for dark-mode
