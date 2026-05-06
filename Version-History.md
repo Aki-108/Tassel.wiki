@@ -1,4 +1,20 @@
 # 2026
+**V1.9.1 - 06 May 2026**
+* Updated Post Charts to V1.6
+  * Added new charts to analyse feeds
+* Updated Advanced Blacklist to V1.11
+  * Added support for Post Charts
+* Updated User Muting to V1.9
+  * Added support for Post Charts
+* Updated Image Censor to V1.3
+  * Added support for Post Charts
+* Updated Tagging Tools to V2.8
+  * Improved how default tags are handled
+* Updated Note Details to V2.13
+  * Fixed a bug in note highlighting
+* Updated Time Format to V1.10
+  * Fixed mouse inputs for the settings
+
 **V1.9.0 - 26 Apr 2026**
 * Updated User Muting to V1.8
   * Added an alert for muting a user multiple times
