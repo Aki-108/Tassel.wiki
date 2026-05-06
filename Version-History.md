@@ -11,7 +11,7 @@
 * Updated Tagging Tools to V2.8
   * Improved how default tags are handled
 * Updated Note Details to V2.13
-  * Fixed a bug in note highlighting
+  * Fixed a bug in note highlighting in Chromium
 * Updated Time Format to V1.10
   * Fixed mouse inputs for the settings
 
