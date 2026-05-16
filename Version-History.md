@@ -1,4 +1,18 @@
 # 2026
+**V1.10.0 - 16 May 2026**
+* Added a search bar to the extension list
+* Added the ability to expand the Tassel modal
+* Updated Added Accessibility to V1.3
+  * Fixed missing "remove style" icon
+* Updated Advanced Blacklist to V1.12
+  * Fixed missing "blacklist post" icon
+* Updated Tagging Tools to V2.9
+  * Added a list to edit the tag database
+  * Added support for updating the tag database when drafting/queuing/scheduling posts
+  * Fixed text overflow for long tag suggestions
+  * Fixed missing "community tag" icon
+  * Fixed mission "related tag" icon
+
 **V1.9.1 - 06 May 2026**
 * Updated Post Charts to V1.6
   * Added new charts to analyse feeds
