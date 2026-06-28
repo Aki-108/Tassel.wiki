@@ -1,4 +1,7 @@
 # 2026
+**V1.10.1 - 28 Jun 2026**
+* Updated JSON Manager to fix loading modal data
+
 **V1.10.0 - 16 May 2026**
 * Added a search bar to the extension list
 * Added the ability to expand the Tassel modal
