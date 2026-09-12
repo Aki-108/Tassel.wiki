@@ -1,4 +1,8 @@
 # 2026
+**V1.10.2 - 12 Sep 2026**
+* Updated Fort Archive to V1.1
+  * Added Fort Downloader
+
 **V1.10.1 - 28 Jun 2026**
 * Updated JSON Manager to fix loading modal data
 
