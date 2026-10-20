@@ -1,4 +1,7 @@
 # 2026
+**V1.10.3 - 20 Oct 2026**
+* Hot-fix of Tassel to load again, after the Invite and Donation buttons have been removed
+
 **V1.10.2 - 12 Sep 2026**
 * Updated Fort Archive to V1.1
   * Added Fort Downloader
