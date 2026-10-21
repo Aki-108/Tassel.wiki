@@ -1,4 +1,11 @@
 # 2026
+**V1.10.4 - 21 Oct 2026**
+* Updated Fort Archive to V1.2
+  * Fixed icon colors in the fort download
+  * Fixed a typo
+* Updated Post Charts to V1.7
+  * Removed funding charts
+
 **V1.10.3 - 20 Oct 2026**
 * Hot-fix of Tassel to load again, after the Invite and Donation buttons have been removed
 
