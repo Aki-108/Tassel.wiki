@@ -1,7 +1,7 @@
 # 2026
 **V1.10.5 - 01 Nov 2026**
 * Updated Fort Archive to V1.3
-  * Downloads every avatar now, not just your own
+  * Added downloading of every avatar, not just your own
   * Fixed a bug caused by embeds, that broke the whole archive
   * Fixed a bug that caused some images not to display
 
