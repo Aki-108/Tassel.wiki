@@ -1,4 +1,9 @@
 # 2026
+**V1.10.6 - 02 Nov 2026**
+* Updated Fort Archive to V1.4
+  * Added the option to not archive photos
+  * Added original/reblog filtering to the archive
+
 **V1.10.5 - 01 Nov 2026**
 * Updated Fort Archive to V1.3
   * Added downloading of every avatar, not just your own
