@@ -1,4 +1,11 @@
 # 2026
+**V1.10.7 - 05 Nov 2026**
+* Updated Fort Archive to V1.5
+  * Changed how image sources are handled
+  * Fixed a bug, where some avatars didn't load
+  * Fixed a bug, where a self-reblog didn't show comments
+  * Fixed a bug, where only downloading a specific page-range threw an error
+
 **V1.10.6 - 02 Nov 2026**
 * Updated Fort Archive to V1.4
   * Added the option to not archive photos
