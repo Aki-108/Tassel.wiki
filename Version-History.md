@@ -1,4 +1,9 @@
 # 2026
+**V1.10.9 - 09 Nov 2026**
+* Updated Fort Archive to V1.7
+  * Added support for community posts
+  * Changed download restrictions to be optional
+
 **V1.10.8 - 08 Nov 2026**
 * Updated Fort Archive to V1.6
   * Restricted downloading of images to Pillowfort and Tumblr
