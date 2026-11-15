@@ -1,4 +1,10 @@
 # 2026
+**V1.10.10 - 15 Nov 2026**
+* Updated Fort Archive to V 1.8
+  * Added support for multi-tag searching
+  * Fixed a bug for processing image paths
+  * Changed how loading of community posts is handled
+
 **V1.10.9 - 09 Nov 2026**
 * Updated Fort Archive to V1.7
   * Added support for community posts
