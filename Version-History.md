@@ -1,6 +1,11 @@
 # 2026
+**V1.10.11 - 16 Nov 2026**
+* Updated Fort Archive to V1.9
+  * Fixed a bug with handling images without file types
+  * Fixed a bug with embeds in Chromium
+
 **V1.10.10 - 15 Nov 2026**
-* Updated Fort Archive to V 1.8
+* Updated Fort Archive to V1.8
   * Added support for multi-tag searching
   * Fixed a bug for processing image paths
   * Changed how loading of community posts is handled
