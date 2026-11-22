@@ -6,6 +6,7 @@
   * Added displaying of community name to community posts
   * Added estimated downloading time
   * Fixed a bug with empty images
+  * Fixed a bug with displaying comments on community posts
   * Improved loading time
 
 **V1.10.11 - 16 Nov 2026**
