@@ -1,4 +1,13 @@
 # 2026
+**V1.10.12 - 22 Nov 2026**
+* Updated Fort Archive to V1.10
+  * Added collapsible sidebar
+  * Added archiving of messages
+  * Added displaying of community name to community posts
+  * Added estimated downloading time
+  * Fixed a bug with empty images
+  * Improved loading time
+
 **V1.10.11 - 16 Nov 2026**
 * Updated Fort Archive to V1.9
   * Fixed a bug with handling images without file types
