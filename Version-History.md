@@ -1,4 +1,9 @@
 # 2026
+**V1.10.13 - 01 Dec 2026**
+* Updated Fort Archive to V1.11
+  * Added logging to loading communities
+  * Changed formatting for messages
+
 **V1.10.12 - 22 Nov 2026**
 * Updated Fort Archive to V1.10
   * Added collapsible sidebar
