@@ -1,4 +1,8 @@
 # 2026
+**V1.10.15 - 04 Dec 2026**
+* Updated Fort Archive to V1.13
+  * Fixed a bug with downloading community posts with only one page
+
 **V1.10.14 - 04 Dec 2026**
 * Updated Fort Archive to V1.12
   * Added the ability to restart loading of community posts
